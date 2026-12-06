@@ -2,6 +2,13 @@
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
+    <script>
+        // GitHub Pages（ren-atomo.github.io/portfolio/）で開かれたら tomonoba.com の同じページへ移す。
+        // 名刺の QR コードが GitHub の URL のため。tomonoba.com では何もしない。
+        if (location.hostname.endsWith("github.io")) {
+            location.replace("https://tomonoba.com" + location.pathname.replace(/^\/portfolio/, "") + location.search + location.hash);
+        }
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
     <title>管理ページ - 堤 廉太郎</title>
